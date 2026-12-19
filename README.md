@@ -6,11 +6,9 @@ The website features a clean, column-based layout, product highlights, interacti
 
 ## 🌐 Live Website
 
-**Live Demo:** [NOVA One — Product Landing Page](https://nova-product-landing-page.vercel.app/)
-
-**GitHub Repository:** [nova-product-landing-page](https://github.com/afrid786874/nova-product-landing-page)
-
-**Deployment Platform:** Vercel
+- **Live Demo:** [https://nova-product-landing-page.vercel.app/](https://nova-product-landing-page.vercel.app/)
+- **GitHub Repository:** [https://github.com/afrid786874/nova-product-landing-page](https://github.com/afrid786874/nova-product-landing-page)
+- **Deployment Platform:** Vercel
 
 ## 🖥️ Website Screenshots
 
