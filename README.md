@@ -1,126 +1,191 @@
 # NOVA One — Product Landing Page
 
-A responsive product landing page built with **HTML, CSS, JavaScript and Vite**. This is a student concept project created for the Product Landing Page assignment.
+A modern, responsive product landing page for **NOVA One**, a fictional premium wireless headphone brand. This project was developed using HTML, CSS, JavaScript and Vite as part of a Product Landing Page assignment.
 
-## Features
+The website features a clean, column-based layout, product highlights, interactive product selection, a front-end shopping bag and responsive navigation.
 
-- Responsive, column-based layout for desktop, tablet and mobile
-- Product hero section and image-led feature cards
-- Product details and specification list
-- Interactive finish/color selector
-- Functional front-end shopping bag with finish variants, quantity controls, subtotal and remove option
-- Expandable/collapsible product specification rows
-- Newsletter form with email validation and success message
-- Mobile navigation menu
-- Accessible labels, status messages and reduced-motion support
+## 🌐 Live Website
 
-## Tech stack
+**Live Demo:** [NOVA One — Product Landing Page](https://nova-product-landing-page.vercel.app/)
 
-- HTML5
-- CSS3 (Grid, Flexbox, media queries)
-- Vanilla JavaScript
-- Vite (local development server and production build)
+**GitHub Repository:** [nova-product-landing-page](https://github.com/afrid786874/nova-product-landing-page)
 
-No backend or database is required. The shopping bag and newsletter interactions are front-end demonstrations only; they do not process real payments or store subscriber data.
+**Deployment Platform:** Vercel
 
-## Requirements
+## 🖥️ Website Screenshots
 
-- Node.js LTS (includes npm)
-- Visual Studio Code
-- A modern browser
-- Internet connection for the remote Unsplash images and Google Fonts
+### Desktop View
 
-## Run locally
+![NOVA One Desktop Website](screenshots/desktop.png)
 
-1. Download and extract the project ZIP.
-2. Open the extracted `product-landing-page` folder in VS Code.
-3. Open the VS Code terminal: **Terminal → New Terminal**.
-4. Confirm Node.js and npm are installed:
+### Mobile View
 
-   ```bash
-   node -v
-   npm -v
-   ```
+![NOVA One Mobile Website](screenshots/mobile.jpeg)
 
-5. Install the project dependency:
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- Responsive, column-based layout for desktop, tablet and mobile devices.
+- Modern product hero section with product imagery.
+- Image-led product feature cards.
+- Product details and specifications.
+- Interactive product finish and colour selector.
+- Front-end shopping bag with product finish variants.
+- Shopping bag quantity controls and subtotal calculation.
+- Remove products from the shopping bag.
+- Expandable and collapsible product specification sections.
+- Newsletter form with email validation and success message.
+- Responsive mobile navigation menu.
+- Accessible labels and status messages.
+- Reduced-motion support for improved accessibility.
 
-6. Start the development server:
+## 🛠️ Tech Stack
 
-   ```bash
-   npm run dev
-   ```
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Interactive functionality |
+| CSS Grid | Column-based layout |
+| Flexbox | Flexible component alignment |
+| Vite | Development server and production build |
+| GitHub | Source code hosting |
+| Vercel | Website deployment |
 
-7. Open the local URL printed in the terminal (usually `http://localhost:5173`).
+## 📋 Requirements
 
-Stop the server with `Ctrl + C`.
+Before running the project locally, make sure you have:
 
-## Production build
+- Node.js LTS installed.
+- npm (included with Node.js).
+- Visual Studio Code or another code editor.
+- A modern web browser.
+- Internet connection for remote Unsplash images and Google Fonts.
 
-Run:
+## 🚀 Run the Project Locally
+
+### 1. Clone the repository
+
+Open PowerShell or a terminal and execute:
+
+```bash
+git clone https://github.com/afrid786874/nova-product-landing-page.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd nova-product-landing-page
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Open the website
+
+Open the local URL displayed in the terminal. Usually:
+
+```text
+http://localhost:5173/
+```
+
+To stop the development server, press `Ctrl + C`.
+
+## 🏗️ Production Build
+
+To generate an optimised production build, execute:
 
 ```bash
 npm run build
 ```
 
-Vite creates the production website in the `dist` folder. To preview that build locally:
+Vite generates the production files inside the `dist` directory.
+
+To preview the production build locally:
 
 ```bash
 npm run preview
 ```
 
-## Suggested manual test checklist
+## 🧪 Testing Checklist
 
-- [ ] Open the page at desktop width and check all sections.
-- [ ] Resize to tablet and mobile widths; confirm there is no horizontal overflow.
-- [ ] Open and close the mobile navigation.
-- [ ] Click each navigation link and confirm it scrolls to the correct section.
-- [ ] Select each product finish; confirm the selected state and text update.
-- [ ] Click **Add to bag**; confirm the live message and item count update.
-- [ ] Submit the newsletter form with an invalid email; confirm browser validation.
-- [ ] Submit with a valid email; confirm the demo success message.
-- [ ] Run `npm run build`; confirm the command completes without errors.
+The following checks can be used to evaluate the website:
 
-## Project structure
+- [ ] Verify the website at desktop screen sizes.
+- [ ] Verify responsive behaviour at tablet and mobile screen sizes.
+- [ ] Check for unwanted horizontal scrolling.
+- [ ] Open and close the mobile navigation menu.
+- [ ] Verify that navigation links move to the correct sections.
+- [ ] Select different product finishes and verify the selected state.
+- [ ] Add a product to the shopping bag.
+- [ ] Verify shopping bag item count and subtotal.
+- [ ] Test quantity controls and product removal.
+- [ ] Expand and collapse product specification sections.
+- [ ] Submit the newsletter form with an invalid email.
+- [ ] Submit the newsletter form with a valid email and verify the demo success message.
+- [ ] Run `npm run build` and verify that the build completes successfully.
+
+## 📁 Project Structure
 
 ```text
-product-landing-page/
+nova-product-landing-page/
+│
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── README.md
 ├── .gitignore
-├── public/
-└── src/
-    ├── main.js
-    └── style.css
+│
+├── src/
+│   ├── main.js
+│   └── style.css
+│
+└── screenshots/
+    ├── desktop.png
+    └── mobile.jpeg
 ```
 
-## GitHub submission
+## ⚠️ Project Limitations
 
-Create a **public** repository on GitHub, for example `product-landing-page`.
+- This is a frontend demonstration project.
+- No backend server or database is connected.
+- Product information, pricing and specifications are fictional sample content.
+- The shopping bag operates on the frontend and does not provide real order processing.
+- Checkout does not process actual payments.
+- Newsletter submissions are not stored or sent to a mailing service.
+- Product photography is loaded from Unsplash URLs.
 
-From the project folder, run:
+## 🔮 Future Enhancements
 
-```bash
-git init
-git add .
-git commit -m "Build responsive NOVA product landing page"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/product-landing-page.git
-git push -u origin main
-```
+- Backend and database integration.
+- User registration and authentication.
+- Real payment gateway integration.
+- Order management and tracking.
+- Product inventory management.
+- Newsletter subscription service integration.
 
-Replace `YOUR-USERNAME` with your GitHub username. Do not upload `node_modules` or `dist`; `.gitignore` excludes them.
+## 📦 Submission Details
 
-## Submission items
+**Project Name:** NOVA One — Product Landing Page
 
-1. Public GitHub repository URL.
-2. Screenshot(s) showing the desktop and mobile layouts, or a short demo video.
-3. This README containing setup, features and test instructions.
+**Project Type:** Frontend Web Development
 
-## Image and content note
+**Repository:** [GitHub Repository](https://github.com/afrid786874/nova-product-landing-page)
 
-The NOVA brand, product copy, price and product specifications are fictional sample content for this assignment. Product photography is loaded from Unsplash URLs. Replace the sample content if your instructor has assigned a specific real product.
+**Live Website:** [Vercel Deployment](https://nova-product-landing-page.vercel.app/)
+
+**Screenshots:** Desktop and mobile website screenshots are available in the `screenshots` directory.
+
+## 📝 Image and Content Disclaimer
+
+NOVA One is a fictional headphone brand created for educational and demonstration purposes. The product name, brand identity, descriptions, pricing and specifications are sample content and do not represent an actual commercial product.
+
+Product photography is sourced from Unsplash. This project is intended for educational purposes as part of a frontend product landing page assignment.
